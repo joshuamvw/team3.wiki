@@ -261,6 +261,8 @@ API DOCUMENTATION
 
 JavaDoc created in the code. To run, click go live on vscode, go into the target folder,then into the site folder, then into APIdocs folder. The documentation will open automatically.
 
+
+
 ![image](https://github.com/joshuamvw/team3/assets/98187485/3dabf858-b74c-49b5-9de4-283ddb7324fd)
 ![image](https://github.com/joshuamvw/team3/assets/98187485/afdcc922-64b0-44f3-b52d-b5f23cbb1a7a)
 ![image](https://github.com/joshuamvw/team3/assets/98187485/a01a7293-3f41-488c-a5dd-93a2daaa029c)
